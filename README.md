@@ -12,10 +12,10 @@ Each smaller mod ships as an **`.sdkmod`** file — a zip with one top-level fol
 
 ## Windows Smart App Control / SmartScreen note
 
-The **Squ1ggs Boosting Tools** portable EXE is often flagged or blocked by **Windows Smart App Control** (or Defender SmartScreen) on Windows 11. This is a false positive because it is an unsigned free indie app — Microsoft requires a paid code-signing certificate for Smart App Control to trust new EXEs automatically. The EXE is just the Electron desktop UI and Python SDK mod files packed together.
+The **Squ1ggs Boosting Tools** portable EXE is often flagged or blocked by **Windows Smart App Control** (or Defender SmartScreen) on Windows 11. This is a false positive because it is an unsigned free app — Microsoft requires a paid code-signing certificate for Smart App Control to trust new EXEs automatically. The EXE is just the Electron desktop UI and Python SDK mod files packed together.
 
 - **SmartScreen warning:** click **More info → Run anyway**.
-- **Smart App Control block (no "Run anyway" button):** open **Windows Security → App & browser control → Smart App Control** to turn it off if you want to run unsigned indie apps.
+- **Smart App Control block (no "Run anyway" button):** open **Windows Security → App & browser control → Smart App Control** to turn it off if you want to run unsigned apps.
 
 ---
 ## Mods in this repo
